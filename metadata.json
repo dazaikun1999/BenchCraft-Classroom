@@ -1,0 +1,6 @@
+{
+  "name": "BenchCraft — Classroom Seating & Constraint Engine",
+  "description": "Precision classroom seating chart builder and constraint-based solver connected to Google Sheets via Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
